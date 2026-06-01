@@ -1,0 +1,85 @@
+version: "3.9"
+
+# ============================================================
+# neuro-trainee docker-compose
+# Сервисы: neo4j, app (FastAPI + Hermes + Parser)
+# ============================================================
+
+services:
+
+  # ----------------------------------------------------------
+  # Neo4j — граф знаний
+  # ----------------------------------------------------------
+  neo4j:
+    image: neo4j:5.20-community
+    container_name: neuro_neo4j
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASS:-password123}
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_dbms_security_procedures_unrestricted: "apoc.*"
+      NEO4J_dbms_memory_heap_initial__size: "512m"
+      NEO4J_dbms_memory_heap_max__size: "2G"
+      NEO4J_dbms_memory_pagecache_size: "512m"
+    ports:
+      - "7474:7474"   # HTTP браузер Neo4j
+      - "7687:7687"   # Bolt (драйвер)
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+      - neo4j_import:/var/lib/neo4j/import
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:7474"]
+      interval: 20s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+
+  # ----------------------------------------------------------
+  # App — FastAPI + Hermes Orchestrator + Background Parser
+  # ----------------------------------------------------------
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: neuro_app
+    restart: unless-stopped
+    depends_on:
+      neo4j:
+        condition: service_healthy
+    environment:
+      # Neo4j
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASS: ${NEO4J_PASS:-password123}
+      # OpenRouter (основной API)
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
+      # Hermes (отдельный endpoint если есть, иначе OpenRouter)
+      HERMES_API_KEY: ${HERMES_API_KEY:-}
+      HERMES_BASE_URL: ${HERMES_BASE_URL:-https://openrouter.ai/api/v1}
+      HERMES_MODEL: ${HERMES_MODEL:-nousresearch/hermes-3-llama-3.1-405b}
+      # MiniMax
+      MINIMAX_API_KEY: ${MINIMAX_API_KEY:-}
+      MINIMAX_BASE_URL: ${MINIMAX_BASE_URL:-https://api.minimax.chat/v1}
+      MINIMAX_MODEL: ${MINIMAX_MODEL:-MiniMax-Text-01}
+      # Парсер
+      PARSER_INTERVAL_HOURS: ${PARSER_INTERVAL_HOURS:-2}
+    ports:
+      - "8000:8000"
+    volumes:
+      - app_books:/app/books
+      - app_logs:/app/logs
+      - ./parser_feeds.json:/app/parser_feeds.json  # Список сайтов (синхронизируется с хостом)
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  neo4j_data:
+  neo4j_logs:
+  neo4j_import:
+  app_books:
+  app_logs:

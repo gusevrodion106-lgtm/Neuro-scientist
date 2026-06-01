@@ -1,0 +1,14 @@
+{
+  "art_id": "fd645205285ad55c",
+  "title": "test (часть 11/11)",
+  "url": "file:///home/Rodion/neuro-trainee/books/test.pdf#chunk=11",
+  "content": "us variance\nof return, or a change in the supply of a security. In our analyses the\nXi might represent individual securities or they might represent aggre-\ngates such as, say, bonds, stocks and real estate.15\nTo use the E-V rule in the selection of securities we must have pro-\ncedures for finding reasonable pi and aij. These procedures, I believe,\nshould combine statistical techniques and the judgment of practical\nmen. My feeling is that the statistical computations should be used to\narrive at a tentative set of pi and aij. Judgment should then be used\nin increasing or decreasing some of these pi and uij on the basis of fac-\ntors or nuances not taken into account by the formal computations.\nUsing this revised set of pi knd uij, the set of efficient E, V combina-\ntions could be computed, the investor could select the combination he\npreferred, and the portfolio which gave rise to this E, V combination\ncould be found.\nOne suggestion as to tentative pi, aijis to use the observed pi, aii\nfor some period of the past. I believe that better methods, which take\ninto account more information, can be found. I believe that what is\nneeded is essentially a \"probabilistic\" reformulation of security analy-\nsis. I will not pursue this subject here, for this is \"another story.\" It is\na story of which I have read only the first page of the first chapter.\nIn this paper we have considered the second stage in the process of\nselecting a portfolio. This stage starts with the relevant beliefs about\nthe securities involved and ends with the selection of a portfolio. We\nhave not considered the first stage: the formation of the relevant be-\nliefs on the basis of observation.\n15. Care must be used in using and interpreting relations among aggregates. We cannot\ndeal here with the problems and pitfalls of aggregation.\nView publication stats",
+  "summary": "us variance\nof return, or a change in the supply of a security. In our analyses the\nXi might represent individual securities or they might represent aggre-\ngates such as, say, bonds, stocks and real estate.15\nTo use the E-V rule in the selection of securities we must have pro-\ncedures for finding reasonable pi and aij. These procedures, I believe,\nshould combine statistical techniques and the judgment of practical\nmen. My feeling is that the statistical computations should be used to\narrive at a",
+  "source": "pdf:test",
+  "tags": [
+    "pdf",
+    "book"
+  ],
+  "published": "",
+  "scraped_at": "2026-05-25T23:07:12.740846+00:00"
+}

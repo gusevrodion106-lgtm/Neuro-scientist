@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+neo4j_data/
+neo4j_logs/
+*.egg-info/
+dist/
+build/
+.DS_Store

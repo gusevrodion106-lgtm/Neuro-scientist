@@ -1,0 +1,11 @@
+{
+  "name": "RSI Mean Reversion + Regime Filter",
+  "description": "Long при RSI < 30 в боковике, выход при RSI > 70",
+  "indicators": ["RSI", "ADX"],
+  "entry_condition": "RSI < 30 and ADX < 20",
+  "exit_condition": "RSI > 70",
+  "stop_loss": 0.02,
+  "take_profit": 0.04,
+  "regime": "Sideways",
+  "leverage": 3
+}

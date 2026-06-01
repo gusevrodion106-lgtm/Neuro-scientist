@@ -1,0 +1,28 @@
+{
+  "ohlcv": [
+    {"timestamp": 1, "open": 100.0, "high": 101.0, "low": 99.0, "close": 100.5, "volume": 15000},
+    {"timestamp": 2, "open": 100.5, "high": 102.0, "low": 100.0, "close": 101.5, "volume": 18000},
+    {"timestamp": 3, "open": 101.5, "high": 103.0, "low": 101.0, "close": 102.5, "volume": 20000},
+    {"timestamp": 4, "open": 102.5, "high": 104.0, "low": 102.0, "close": 103.0, "volume": 22000},
+    {"timestamp": 5, "open": 103.0, "high": 103.5, "low": 102.0, "close": 102.5, "volume": 17000},
+    {"timestamp": 6, "open": 102.5, "high": 103.0, "low": 101.0, "close": 101.5, "volume": 16000},
+    {"timestamp": 7, "open": 101.5, "high": 102.0, "low": 100.0, "close": 100.5, "volume": 14000},
+    {"timestamp": 8, "open": 100.5, "high": 101.0, "low": 99.0, "close": 99.5, "volume": 13000},
+    {"timestamp": 9, "open": 99.5, "high": 100.0, "low": 98.0, "close": 98.5, "volume": 12000},
+    {"timestamp": 10, "open": 98.5, "high": 99.0, "low": 97.0, "close": 97.5, "volume": 11000}
+  ],
+  "asset": "BTC/USDT",
+  "period": "2024-01-01 to 2024-01-10",
+  "indicators": {
+    "RSI(14)": 28.5,
+    "ADX(14)": 15.2,
+    "ATR(14)": 2.1,
+    "SMA(20)": 101.0,
+    "EMA(12)": 100.2
+  },
+  "macro": {
+    "DXY": 104.5,
+    "Funding Rate": 0.012,
+    "Fear & Greed": 35
+  }
+}

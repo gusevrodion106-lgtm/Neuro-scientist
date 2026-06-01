@@ -1,0 +1,104 @@
+[
+  {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "news"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "CoinTelegraph",
+    "url": "https://cointelegraph.com/rss",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "news"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Decrypt",
+    "url": "https://decrypt.co/feed",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "news"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "The Block",
+    "url": "https://www.theblock.co/rss.xml",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "research"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Blockonomi",
+    "url": "https://blockonomi.com/feed/",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "education"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "CryptoQuant Blog",
+    "url": "https://cryptoquant.com/feed",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "on-chain",
+      "analytics"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Glassnode Insights",
+    "url": "https://insights.glassnode.com/rss/",
+    "type": "rss",
+    "tags": [
+      "crypto",
+      "on-chain",
+      "analytics"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "QuantInsti Blog",
+    "url": "https://blog.quantinsti.com/feed/",
+    "type": "rss",
+    "tags": [
+      "algotrading",
+      "education"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "Towards Data Science (Trading)",
+    "url": "https://towardsdatascience.com/feed/tagged/algorithmic-trading",
+    "type": "rss",
+    "tags": [
+      "algotrading",
+      "ml"
+    ],
+    "enabled": true
+  },
+  {
+    "name": "QuantConnect Blog",
+    "url": "https://www.quantconnect.com/blog/rss",
+    "type": "rss",
+    "tags": [
+      "algotrading",
+      "backtesting"
+    ],
+    "enabled": false
+  }
+]

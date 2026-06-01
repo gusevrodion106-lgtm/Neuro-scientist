@@ -1,0 +1,20 @@
+[
+  {
+    "name": "CNN_CandlePatterns",
+    "type": "deep_learning",
+    "signals": ["long", "short", "flat"],
+    "description": "CNN для классификации свечных паттернов"
+  },
+  {
+    "name": "XGBoost_Technical",
+    "type": "gradient_boosting",
+    "signals": ["long", "short", "flat"],
+    "description": "XGBoost на технических индикаторах"
+  },
+  {
+    "name": "RSI_MeanReversion",
+    "type": "rule_based",
+    "signals": ["long", "flat"],
+    "description": "Простое правило входа при RSI < 30"
+  }
+]

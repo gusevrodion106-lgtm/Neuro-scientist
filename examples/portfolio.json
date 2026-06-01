@@ -1,0 +1,24 @@
+{
+  "id": "demo_portfolio",
+  "total_capital": 100000,
+  "bots": [
+    {
+      "name": "BTC_Breakout",
+      "asset": "BTC/USDT",
+      "capital_pct": 0.40,
+      "returns": [0.01, -0.02, 0.015, 0.005, -0.01, 0.02, 0.01, -0.005, 0.01, 0.015]
+    },
+    {
+      "name": "ETH_MeanRev",
+      "asset": "ETH/USDT",
+      "capital_pct": 0.35,
+      "returns": [0.005, 0.01, -0.01, 0.02, 0.01, -0.015, 0.005, 0.01, -0.005, 0.02]
+    },
+    {
+      "name": "SOL_Momentum",
+      "asset": "SOL/USDT",
+      "capital_pct": 0.25,
+      "returns": [0.02, 0.03, -0.02, 0.01, 0.025, -0.01, 0.015, 0.005, 0.02, 0.01]
+    }
+  ]
+}

@@ -1,0 +1,806 @@
+{
+  "ohlcv": [
+    {
+      "timestamp": 1,
+      "open": 99.51,
+      "high": 100.72,
+      "low": 98.83,
+      "close": 100.0,
+      "volume": 45190
+    },
+    {
+      "timestamp": 2,
+      "open": 100.18,
+      "high": 100.95,
+      "low": 99.59,
+      "close": 99.93,
+      "volume": 29234
+    },
+    {
+      "timestamp": 3,
+      "open": 99.78,
+      "high": 100.29,
+      "low": 98.82,
+      "close": 99.84,
+      "volume": 27261
+    },
+    {
+      "timestamp": 4,
+      "open": 100.26,
+      "high": 101.02,
+      "low": 99.28,
+      "close": 99.79,
+      "volume": 16973
+    },
+    {
+      "timestamp": 5,
+      "open": 100.51,
+      "high": 100.81,
+      "low": 99.5,
+      "close": 100.14,
+      "volume": 49909
+    },
+    {
+      "timestamp": 6,
+      "open": 99.77,
+      "high": 100.45,
+      "low": 99.61,
+      "close": 100.07,
+      "volume": 44757
+    },
+    {
+      "timestamp": 7,
+      "open": 99.74,
+      "high": 100.34,
+      "low": 98.84,
+      "close": 99.32,
+      "volume": 17331
+    },
+    {
+      "timestamp": 8,
+      "open": 99.92,
+      "high": 100.79,
+      "low": 98.66,
+      "close": 99.49,
+      "volume": 30153
+    },
+    {
+      "timestamp": 9,
+      "open": 99.1,
+      "high": 99.59,
+      "low": 98.53,
+      "close": 99.36,
+      "volume": 15161
+    },
+    {
+      "timestamp": 10,
+      "open": 98.84,
+      "high": 99.73,
+      "low": 98.77,
+      "close": 99.25,
+      "volume": 44911
+    },
+    {
+      "timestamp": 11,
+      "open": 99.57,
+      "high": 99.7,
+      "low": 98.83,
+      "close": 99.3,
+      "volume": 46031
+    },
+    {
+      "timestamp": 12,
+      "open": 99.09,
+      "high": 99.94,
+      "low": 98.49,
+      "close": 99.42,
+      "volume": 23880
+    },
+    {
+      "timestamp": 13,
+      "open": 100.43,
+      "high": 101.19,
+      "low": 99.31,
+      "close": 100.0,
+      "volume": 30428
+    },
+    {
+      "timestamp": 14,
+      "open": 100.23,
+      "high": 101.0,
+      "low": 99.85,
+      "close": 100.33,
+      "volume": 43919
+    },
+    {
+      "timestamp": 15,
+      "open": 100.33,
+      "high": 100.63,
+      "low": 100.27,
+      "close": 100.38,
+      "volume": 11378
+    },
+    {
+      "timestamp": 16,
+      "open": 100.1,
+      "high": 100.33,
+      "low": 99.79,
+      "close": 100.01,
+      "volume": 14652
+    },
+    {
+      "timestamp": 17,
+      "open": 99.71,
+      "high": 99.77,
+      "low": 99.44,
+      "close": 99.5,
+      "volume": 12058
+    },
+    {
+      "timestamp": 18,
+      "open": 99.99,
+      "high": 100.06,
+      "low": 99.39,
+      "close": 99.63,
+      "volume": 41812
+    },
+    {
+      "timestamp": 19,
+      "open": 99.99,
+      "high": 100.41,
+      "low": 99.06,
+      "close": 100.28,
+      "volume": 47423
+    },
+    {
+      "timestamp": 20,
+      "open": 100.38,
+      "high": 100.62,
+      "low": 99.83,
+      "close": 100.3,
+      "volume": 36677
+    },
+    {
+      "timestamp": 21,
+      "open": 99.94,
+      "high": 100.34,
+      "low": 99.51,
+      "close": 100.25,
+      "volume": 37759
+    },
+    {
+      "timestamp": 22,
+      "open": 100.42,
+      "high": 101.38,
+      "low": 100.37,
+      "close": 100.51,
+      "volume": 16449
+    },
+    {
+      "timestamp": 23,
+      "open": 99.35,
+      "high": 100.51,
+      "low": 98.55,
+      "close": 99.78,
+      "volume": 17161
+    },
+    {
+      "timestamp": 24,
+      "open": 99.38,
+      "high": 99.82,
+      "low": 98.93,
+      "close": 99.63,
+      "volume": 37648
+    },
+    {
+      "timestamp": 25,
+      "open": 99.56,
+      "high": 100.33,
+      "low": 98.69,
+      "close": 99.87,
+      "volume": 14940
+    },
+    {
+      "timestamp": 26,
+      "open": 100.25,
+      "high": 101.17,
+      "low": 99.7,
+      "close": 100.31,
+      "volume": 13315
+    },
+    {
+      "timestamp": 27,
+      "open": 100.34,
+      "high": 100.88,
+      "low": 100.17,
+      "close": 100.19,
+      "volume": 16112
+    },
+    {
+      "timestamp": 28,
+      "open": 100.8,
+      "high": 101.66,
+      "low": 100.21,
+      "close": 100.38,
+      "volume": 41826
+    },
+    {
+      "timestamp": 29,
+      "open": 100.48,
+      "high": 101.37,
+      "low": 99.58,
+      "close": 100.5,
+      "volume": 20789
+    },
+    {
+      "timestamp": 30,
+      "open": 100.77,
+      "high": 101.89,
+      "low": 100.5,
+      "close": 100.89,
+      "volume": 39819
+    },
+    {
+      "timestamp": 31,
+      "open": 100.12,
+      "high": 101.03,
+      "low": 99.39,
+      "close": 100.33,
+      "volume": 46422
+    },
+    {
+      "timestamp": 32,
+      "open": 100.78,
+      "high": 101.27,
+      "low": 100.43,
+      "close": 100.62,
+      "volume": 24267
+    },
+    {
+      "timestamp": 33,
+      "open": 100.32,
+      "high": 100.9,
+      "low": 99.31,
+      "close": 99.86,
+      "volume": 30552
+    },
+    {
+      "timestamp": 34,
+      "open": 98.11,
+      "high": 99.12,
+      "low": 97.62,
+      "close": 98.55,
+      "volume": 44807
+    },
+    {
+      "timestamp": 35,
+      "open": 97.91,
+      "high": 99.19,
+      "low": 97.83,
+      "close": 98.25,
+      "volume": 22178
+    },
+    {
+      "timestamp": 36,
+      "open": 97.38,
+      "high": 97.86,
+      "low": 96.54,
+      "close": 97.8,
+      "volume": 36461
+    },
+    {
+      "timestamp": 37,
+      "open": 97.85,
+      "high": 99.1,
+      "low": 97.61,
+      "close": 98.23,
+      "volume": 48962
+    },
+    {
+      "timestamp": 38,
+      "open": 98.1,
+      "high": 98.63,
+      "low": 97.45,
+      "close": 98.55,
+      "volume": 47042
+    },
+    {
+      "timestamp": 39,
+      "open": 97.97,
+      "high": 98.89,
+      "low": 97.75,
+      "close": 97.95,
+      "volume": 30590
+    },
+    {
+      "timestamp": 40,
+      "open": 98.11,
+      "high": 98.76,
+      "low": 97.45,
+      "close": 98.37,
+      "volume": 29660
+    },
+    {
+      "timestamp": 41,
+      "open": 97.83,
+      "high": 98.78,
+      "low": 96.92,
+      "close": 97.87,
+      "volume": 10610
+    },
+    {
+      "timestamp": 42,
+      "open": 97.79,
+      "high": 98.81,
+      "low": 96.82,
+      "close": 97.83,
+      "volume": 14801
+    },
+    {
+      "timestamp": 43,
+      "open": 97.73,
+      "high": 98.22,
+      "low": 97.56,
+      "close": 97.69,
+      "volume": 32872
+    },
+    {
+      "timestamp": 44,
+      "open": 98.12,
+      "high": 98.98,
+      "low": 97.38,
+      "close": 97.74,
+      "volume": 20338
+    },
+    {
+      "timestamp": 45,
+      "open": 98.08,
+      "high": 98.68,
+      "low": 97.79,
+      "close": 98.14,
+      "volume": 44664
+    },
+    {
+      "timestamp": 46,
+      "open": 97.97,
+      "high": 99.26,
+      "low": 97.68,
+      "close": 98.46,
+      "volume": 16788
+    },
+    {
+      "timestamp": 47,
+      "open": 99.06,
+      "high": 99.2,
+      "low": 98.52,
+      "close": 98.63,
+      "volume": 17014
+    },
+    {
+      "timestamp": 48,
+      "open": 99.19,
+      "high": 99.34,
+      "low": 98.67,
+      "close": 98.95,
+      "volume": 23803
+    },
+    {
+      "timestamp": 49,
+      "open": 99.4,
+      "high": 99.61,
+      "low": 98.56,
+      "close": 99.19,
+      "volume": 27300
+    },
+    {
+      "timestamp": 50,
+      "open": 98.88,
+      "high": 99.13,
+      "low": 97.98,
+      "close": 98.88,
+      "volume": 13329
+    },
+    {
+      "timestamp": 51,
+      "open": 98.12,
+      "high": 98.94,
+      "low": 97.85,
+      "close": 98.52,
+      "volume": 10232
+    },
+    {
+      "timestamp": 52,
+      "open": 98.13,
+      "high": 98.42,
+      "low": 97.17,
+      "close": 98.29,
+      "volume": 20589
+    },
+    {
+      "timestamp": 53,
+      "open": 98.77,
+      "high": 99.32,
+      "low": 98.11,
+      "close": 98.54,
+      "volume": 10633
+    },
+    {
+      "timestamp": 54,
+      "open": 98.03,
+      "high": 99.34,
+      "low": 97.35,
+      "close": 98.41,
+      "volume": 19768
+    },
+    {
+      "timestamp": 55,
+      "open": 99.61,
+      "high": 100.44,
+      "low": 98.98,
+      "close": 99.56,
+      "volume": 19705
+    },
+    {
+      "timestamp": 56,
+      "open": 99.08,
+      "high": 99.2,
+      "low": 98.72,
+      "close": 99.15,
+      "volume": 12614
+    },
+    {
+      "timestamp": 57,
+      "open": 99.0,
+      "high": 99.21,
+      "low": 98.36,
+      "close": 98.61,
+      "volume": 16736
+    },
+    {
+      "timestamp": 58,
+      "open": 98.84,
+      "high": 99.54,
+      "low": 97.98,
+      "close": 98.99,
+      "volume": 20128
+    },
+    {
+      "timestamp": 59,
+      "open": 100.12,
+      "high": 100.35,
+      "low": 99.53,
+      "close": 99.69,
+      "volume": 21603
+    },
+    {
+      "timestamp": 60,
+      "open": 100.32,
+      "high": 100.35,
+      "low": 99.21,
+      "close": 99.94,
+      "volume": 31770
+    },
+    {
+      "timestamp": 61,
+      "open": 100.64,
+      "high": 101.06,
+      "low": 99.69,
+      "close": 100.36,
+      "volume": 26263
+    },
+    {
+      "timestamp": 62,
+      "open": 100.84,
+      "high": 101.87,
+      "low": 100.73,
+      "close": 101.08,
+      "volume": 12537
+    },
+    {
+      "timestamp": 63,
+      "open": 101.39,
+      "high": 101.62,
+      "low": 100.2,
+      "close": 101.03,
+      "volume": 40166
+    },
+    {
+      "timestamp": 64,
+      "open": 100.16,
+      "high": 101.13,
+      "low": 99.29,
+      "close": 100.31,
+      "volume": 24609
+    },
+    {
+      "timestamp": 65,
+      "open": 99.57,
+      "high": 100.24,
+      "low": 99.24,
+      "close": 100.04,
+      "volume": 14549
+    },
+    {
+      "timestamp": 66,
+      "open": 100.99,
+      "high": 101.27,
+      "low": 99.88,
+      "close": 100.52,
+      "volume": 36193
+    },
+    {
+      "timestamp": 67,
+      "open": 99.97,
+      "high": 100.82,
+      "low": 99.46,
+      "close": 99.8,
+      "volume": 11808
+    },
+    {
+      "timestamp": 68,
+      "open": 99.43,
+      "high": 100.78,
+      "low": 99.25,
+      "close": 99.81,
+      "volume": 27397
+    },
+    {
+      "timestamp": 69,
+      "open": 99.48,
+      "high": 100.53,
+      "low": 99.13,
+      "close": 99.94,
+      "volume": 30557
+    },
+    {
+      "timestamp": 70,
+      "open": 99.72,
+      "high": 100.76,
+      "low": 99.6,
+      "close": 99.78,
+      "volume": 47787
+    },
+    {
+      "timestamp": 71,
+      "open": 99.83,
+      "high": 100.19,
+      "low": 99.4,
+      "close": 100.14,
+      "volume": 44073
+    },
+    {
+      "timestamp": 72,
+      "open": 100.86,
+      "high": 101.4,
+      "low": 99.71,
+      "close": 100.43,
+      "volume": 22912
+    },
+    {
+      "timestamp": 73,
+      "open": 101.46,
+      "high": 101.67,
+      "low": 100.79,
+      "close": 101.6,
+      "volume": 31639
+    },
+    {
+      "timestamp": 74,
+      "open": 102.04,
+      "high": 102.72,
+      "low": 101.79,
+      "close": 101.91,
+      "volume": 29681
+    },
+    {
+      "timestamp": 75,
+      "open": 101.61,
+      "high": 102.29,
+      "low": 101.27,
+      "close": 101.6,
+      "volume": 29376
+    },
+    {
+      "timestamp": 76,
+      "open": 101.37,
+      "high": 101.57,
+      "low": 100.64,
+      "close": 101.32,
+      "volume": 34847
+    },
+    {
+      "timestamp": 77,
+      "open": 101.07,
+      "high": 101.99,
+      "low": 100.27,
+      "close": 100.9,
+      "volume": 29723
+    },
+    {
+      "timestamp": 78,
+      "open": 101.28,
+      "high": 102.22,
+      "low": 100.97,
+      "close": 101.38,
+      "volume": 23774
+    },
+    {
+      "timestamp": 79,
+      "open": 101.02,
+      "high": 101.68,
+      "low": 100.36,
+      "close": 101.09,
+      "volume": 40473
+    },
+    {
+      "timestamp": 80,
+      "open": 100.99,
+      "high": 101.74,
+      "low": 100.48,
+      "close": 101.05,
+      "volume": 21120
+    },
+    {
+      "timestamp": 81,
+      "open": 101.59,
+      "high": 101.88,
+      "low": 100.76,
+      "close": 101.43,
+      "volume": 31966
+    },
+    {
+      "timestamp": 82,
+      "open": 100.65,
+      "high": 102.03,
+      "low": 100.42,
+      "close": 101.06,
+      "volume": 30343
+    },
+    {
+      "timestamp": 83,
+      "open": 100.64,
+      "high": 101.12,
+      "low": 100.61,
+      "close": 100.92,
+      "volume": 26046
+    },
+    {
+      "timestamp": 84,
+      "open": 100.47,
+      "high": 101.09,
+      "low": 99.22,
+      "close": 99.99,
+      "volume": 39846
+    },
+    {
+      "timestamp": 85,
+      "open": 99.36,
+      "high": 100.07,
+      "low": 99.17,
+      "close": 99.45,
+      "volume": 35164
+    },
+    {
+      "timestamp": 86,
+      "open": 99.16,
+      "high": 99.41,
+      "low": 98.51,
+      "close": 99.16,
+      "volume": 10363
+    },
+    {
+      "timestamp": 87,
+      "open": 99.76,
+      "high": 100.62,
+      "low": 98.49,
+      "close": 99.37,
+      "volume": 37862
+    },
+    {
+      "timestamp": 88,
+      "open": 99.68,
+      "high": 100.77,
+      "low": 98.99,
+      "close": 99.96,
+      "volume": 40444
+    },
+    {
+      "timestamp": 89,
+      "open": 99.5,
+      "high": 100.2,
+      "low": 98.66,
+      "close": 99.95,
+      "volume": 39914
+    },
+    {
+      "timestamp": 90,
+      "open": 99.72,
+      "high": 100.55,
+      "low": 99.19,
+      "close": 100.08,
+      "volume": 46629
+    },
+    {
+      "timestamp": 91,
+      "open": 100.26,
+      "high": 101.22,
+      "low": 99.28,
+      "close": 100.17,
+      "volume": 43081
+    },
+    {
+      "timestamp": 92,
+      "open": 100.64,
+      "high": 101.63,
+      "low": 100.19,
+      "close": 100.71,
+      "volume": 20430
+    },
+    {
+      "timestamp": 93,
+      "open": 101.41,
+      "high": 101.89,
+      "low": 100.9,
+      "close": 101.16,
+      "volume": 26203
+    },
+    {
+      "timestamp": 94,
+      "open": 101.64,
+      "high": 101.93,
+      "low": 100.51,
+      "close": 101.3,
+      "volume": 41758
+    },
+    {
+      "timestamp": 95,
+      "open": 100.92,
+      "high": 101.19,
+      "low": 100.71,
+      "close": 100.79,
+      "volume": 28725
+    },
+    {
+      "timestamp": 96,
+      "open": 100.97,
+      "high": 101.58,
+      "low": 100.07,
+      "close": 101.24,
+      "volume": 15280
+    },
+    {
+      "timestamp": 97,
+      "open": 101.07,
+      "high": 101.67,
+      "low": 100.37,
+      "close": 101.44,
+      "volume": 24021
+    },
+    {
+      "timestamp": 98,
+      "open": 101.61,
+      "high": 102.47,
+      "low": 101.06,
+      "close": 102.06,
+      "volume": 37248
+    },
+    {
+      "timestamp": 99,
+      "open": 101.6,
+      "high": 102.89,
+      "low": 101.2,
+      "close": 102.04,
+      "volume": 48278
+    },
+    {
+      "timestamp": 100,
+      "open": 103.5,
+      "high": 103.52,
+      "low": 102.13,
+      "close": 103.04,
+      "volume": 47728
+    }
+  ],
+  "asset": "BTC/USDT",
+  "period": "100 candles sample"
+}
