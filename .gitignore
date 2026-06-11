@@ -10,3 +10,17 @@ neo4j_logs/
 dist/
 build/
 .DS_Store
+
+# Output файлы от запусков
+result.json
+result.final.json
+
+# Тестовые медиа в books/
+books/*.mp4
+books/*.mkv
+books/*.webm
+books/*.avi
+books/*.mov
+books/*.m4v
+books/*.mp3
+books/*.wav

@@ -21,7 +21,8 @@ neuro-trainee/
 │   └── risk_manager.py # Рисколог
 ├── librarian/          # Библиотекарь (загрузка знаний в граф)
 │   ├── ingest.py       # Извлечение сущностей из JSON → Neo4j
-│   ├── parser/         # Парсер статей с сайтов + конвертер PDF
+│   ├── parser/         # Парсер статей с сайтов + конвертер PDF 
+│                         + конвертер видео
 ├── main.py             # CLI-оркестратор
 ├── tests/              # Тесты
 └── examples/           # Примеры данных
@@ -44,6 +45,7 @@ neuro-trainee/
 - Python 3.11+
 - Neo4j (локально или удалённо)
 - OpenRouter API ключ
+- ffmpeg (для convert-video)
 
 ### Установка
 ```bash
@@ -86,9 +88,17 @@ python main.py risk --portfolio-file examples/portfolio.json
 ### Загрузка знаний (Библиотекарь)
 ```bash
 python main.py convert-pdf   # PDF → JSON-чанки в books/articles/
+python main.py convert-video   # Видео → JSON-чанки в books/articles/ (требует ffmpeg)
 python main.py parse --run   # Статьи с сайтов → JSON в books/articles/
 python librarian/ingest.py   # JSON → сущности/связи в Neo4j
 ```
+
+### Дополнительно для видео
+Для конвертации видео в текст нужен ffmpeg:
+- Windows: `winget install "FFmpeg (Essentials Build)"`
+- Linux: `sudo apt install ffmpeg`
+- macOS: `brew install ffmpeg`
+
 
 ## Тесты
 
