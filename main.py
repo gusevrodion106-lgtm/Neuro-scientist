@@ -167,6 +167,16 @@ def cmd_convert_pdf(args):
         print("Теперь запустите: python librarian/ingest.py")
 
 
+def cmd_convert_video(args):
+    """Конвертировать видео из books/ в JSON-чанки."""
+    from librarian.parser.video_converter import convert_all_videos
+
+    total = sum(len(v) for v in convert_all_videos().values())
+    print(f"\n📚 Итого сконвертировано чанков: {total}")
+    if total:
+        print("Теперь запустите: python librarian/ingest.py")
+
+
 def cmd_chat(args):
     from chat import run_chat
     run_chat()
@@ -243,6 +253,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     p = sub.add_parser("convert-pdf", help="Конвертировать PDF из books/ в JSON-чанки")
     p.set_defaults(func=cmd_convert_pdf)
+
+    p = sub.add_parser("convert-video", help="Конвертировать видео из books/ в JSON-чанки")
+    p.set_defaults(func=cmd_convert_video)   
 
     p = sub.add_parser("chat", help="Интерактивный чат с Hermes Agent")
     p.set_defaults(func=cmd_chat)
